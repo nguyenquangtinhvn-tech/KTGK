@@ -1,0 +1,37 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36603.0 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "KTGK.GUI", "KTGK.GUI\KTGK.GUI.csproj", "{47E832A0-3A50-4B93-9660-C5D74AFCEDC8}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "KTGK.DAL", "KTGK.DAL\KTGK.DAL.csproj", "{CD7B7585-838A-48E8-ADD0-AD9E4365E2D3}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "KTGK.BUS", "KTGK.BUS\KTGK.BUS.csproj", "{6E468FE3-C8AE-4AE4-9A91-0766036DE9A6}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{47E832A0-3A50-4B93-9660-C5D74AFCEDC8}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{47E832A0-3A50-4B93-9660-C5D74AFCEDC8}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{47E832A0-3A50-4B93-9660-C5D74AFCEDC8}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{47E832A0-3A50-4B93-9660-C5D74AFCEDC8}.Release|Any CPU.Build.0 = Release|Any CPU
+		{CD7B7585-838A-48E8-ADD0-AD9E4365E2D3}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{CD7B7585-838A-48E8-ADD0-AD9E4365E2D3}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{CD7B7585-838A-48E8-ADD0-AD9E4365E2D3}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{CD7B7585-838A-48E8-ADD0-AD9E4365E2D3}.Release|Any CPU.Build.0 = Release|Any CPU
+		{6E468FE3-C8AE-4AE4-9A91-0766036DE9A6}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{6E468FE3-C8AE-4AE4-9A91-0766036DE9A6}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{6E468FE3-C8AE-4AE4-9A91-0766036DE9A6}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{6E468FE3-C8AE-4AE4-9A91-0766036DE9A6}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {3A1A211D-62A9-42B5-9E7F-472E587C4DDD}
+	EndGlobalSection
+EndGlobal
